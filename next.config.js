@@ -12,7 +12,7 @@ const nextConfig = {
   },
   experimental: {
     outputFileTracingIncludes: {
-      '/api/**/*': ['./prisma/dev.db', './prisma/schema.prisma'],
+      '/api/**/*': ['./prisma/schema.prisma'],
     },
   },
 };
